@@ -1,0 +1,14 @@
+# SCOLT / Cursior - Core Dependencies
+# Install: pip install -r requirements.txt
+
+# Core (required for v4_deployment comparison)
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Figures and visualization
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# Optional: SCOLT LLM (OpenAI API)
+# Uncomment for full SCOLT controller with cloud LLM
+# openai>=1.0.0

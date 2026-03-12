@@ -1,0 +1,75 @@
+# =============================================================================
+# SCOLT / Cursior - Git Ignore
+# =============================================================================
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ----- IDE / Editor -----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ----- API Keys / Secrets -----
+.env
+.env.local
+.env.*.local
+*.key
+secrets/
+
+# ----- LaTeX -----
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+
+# ----- Large / Generated (can be regenerated) -----
+*.pdf
+*.png
+*.jpg
+
+# ----- Logs / Temp -----
+logs/
+*.log
+tmp/
+temp/
+
+# ----- Historical versions (only v4 included) -----
+progress_archive/

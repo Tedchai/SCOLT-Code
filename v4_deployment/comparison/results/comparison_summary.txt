@@ -1,0 +1,21 @@
+Controller comparison (same plant, same setpoint profile)
+============================================================
+
+Rule-based:
+  Energy (% of ref):     105.6
+  Comfort viol/week:     3628.8
+  Smoothness (0-1):      0.9866
+  Latency (ms):          0.0
+
+PID+Fuzzy:
+  Energy (% of ref):     104.51
+  Comfort viol/week:     4065.6
+  Smoothness (0-1):      0.0
+  Latency (ms):          0.01
+
+MPC:
+  Energy (% of ref):     116.41
+  Comfort viol/week:     6585.6
+  Smoothness (0-1):      0.8549
+  Latency (ms):          0.14
+

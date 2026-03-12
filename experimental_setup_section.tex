@@ -1,0 +1,30 @@
+% =============================================================================
+% Insert this block after the paragraph ending with
+% "...improvements are expected to be incremental and stability-preserving."
+% and before "\subsection{Evaluation}".
+% =============================================================================
+
+\subsection{Experimental Setup}
+\label{sec:experimental_setup}
+
+To ensure reproducibility and to clarify the computational context of the reported metrics, we summarize the hardware and software environment used for all experiments. No physical plant photos are included; the setup is described in terms of computing platform, software stack, and control interface.
+
+\textbf{Hardware.}
+All controllers (Rule-based, PID+Fuzzy, MPC, and SCOLT) were executed on the same machine to allow fair comparison of latency and memory. The evaluation platform consists of a desktop workstation with an Intel Core i7-12700 processor (12 cores, 2.1--4.9\,GHz), 32\,GB RAM, and no dedicated GPU. The machine runs Windows 10. This configuration is representative of an industrial PC or a building gateway capable of hosting edge-level control and optional cloud API calls. SCOLT's semantic layer invokes an external LLM API over the network; latency figures include this round-trip time. Local-only variants (e.g., with an on-device LLM) would reduce network dependency and can be evaluated under the same metrics on equivalent hardware.
+
+\textbf{Software and control loop.}
+Experiments were conducted in Python 3.10. The PID+Fuzzy and MPC baselines are implemented in-process with NumPy and SciPy (SLSQP for MPC). The SCOLT controller uses the same process and calls the LLM provider via HTTPS. The control loop runs at a fixed sampling interval of 1\,s for simulation-based comparisons; the plant is a discrete-time SOPDT model consistent with the MPC formulation. All timing and memory metrics are collected on this single process, so reported latencies reflect actual step durations (including MPC optimization and SCOLT inference) under identical load.
+
+\textbf{Real-time and deployability context.}
+The 200\,ms end-to-end latency target mentioned in the deployability analysis is compatible with building thermal dynamics, which evolve on minute-level timescales. The measured latencies for PID+Fuzzy and MPC are well below this threshold; SCOLT's latency is dominated by LLM API response time and remains acceptable for supervisory updates that occur at a lower rate than the inner control loop. Memory footprints are obtained from the same process and confirm that all algorithms fit within typical edge or gateway constraints (on the order of hundreds of MB).
+
+This setup is sufficient to compare algorithmic performance, latency, and memory under a single, documented environment. Deployment on embedded or cloud platforms would require platform-specific profiling; the reported numbers provide a consistent baseline for such comparisons.
+
+% =============================================================================
+% Optional shorter version (if space is limited):
+% =============================================================================
+%
+% \subsection{Experimental Setup}
+% \label{sec:experimental_setup}
+%
+% All controllers were run on the same machine: Intel Core i7-12700, 32\,GB RAM, Windows 10, no GPU. The control loop uses a 1\,s sampling interval and a discrete SOPDT plant model. PID+Fuzzy and MPC are implemented in Python (NumPy/SciPy, SLSQP for MPC); SCOLT calls an external LLM API, and reported latency includes this round-trip. Latency and memory figures are from a single process to ensure a fair comparison. The setup is representative of an industrial PC or building gateway and satisfies the 200\,ms deployability target for the considered sampling rate.

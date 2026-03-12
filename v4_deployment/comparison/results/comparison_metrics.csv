@@ -1,0 +1,4 @@
+controller,energy_pct,comfort_violations_per_week,smoothness,latency_ms,steps
+Rule-based,105.6,3628.8,0.9866,0.0,300
+PID+Fuzzy,104.51,4065.6,0.0,0.01,300
+MPC,116.41,6585.6,0.8549,0.14,300

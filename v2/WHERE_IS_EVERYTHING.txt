@@ -1,0 +1,81 @@
+═══════════════════════════════════════════════════════════════════════
+            WHERE IS EVERYTHING? - QUICK FILE FINDER
+═══════════════════════════════════════════════════════════════════════
+
+📍 LOOKING FOR MEETING DOCUMENTS?
+   → docs/meeting_materials/ (16 files all in one place!)
+
+📍 LOOKING FOR RESULTS/DATA?
+   → results_archive/llm_comparison_results/
+   → results_archive/prompt_optimization_results/
+
+📍 LOOKING FOR THE EXACT PROMPTS?
+   → docs/meeting_materials/EXACT_PROMPTS_USED.md (full text)
+   → controllers/prompt_optimization.py (source code, Lines 22-219)
+
+📍 LOOKING FOR NOVELTY/410T/H INFO?
+   → docs/NOVELTY_AND_DETAILED_PROMPTS.md (comprehensive)
+   → docs/meeting_materials/THREE_CRITICAL_QUESTIONS.md (quick)
+
+📍 LOOKING FOR MEASUREMENT METHODOLOGY?
+   → docs/MEASUREMENT_METHODOLOGY.md (12 sections, complete)
+   → docs/METRICS_FOR_SLIDES.md (slide-ready)
+
+📍 LOOKING FOR SOPDT DEFENSE?
+   → docs/EXPERIMENTAL_CREDIBILITY_RESPONSE.md (10 sections)
+   → docs/CREDIBILITY_CONCERNS_ONE_PAGE.md (quick)
+
+📍 LOOKING FOR WEEKLY PROGRESS?
+   → docs/Weekly_Progress_Report_LLM_Control_Optimization.md (full)
+   → docs/Weekly_Summary_One_Page.md (one page)
+
+📍 LOOKING FOR VISUALIZATION?
+   → results_archive/prompt_optimization_results/prompt_comparison_gpt_4o_mini.png
+
+📍 LOOKING FOR SOURCE CODE?
+   → controllers/prompt_optimization.py (6 strategies)
+   → controllers/scotl_optimized.py (enhanced SCOTL)
+   → controllers/scotl_llm_comparison.py (9 LLM models)
+
+📍 LOOKING FOR PLANT MODELS?
+   → plant_simulation/boiler_plant.py (SOPDT Python)
+   → plant_simulation/cplant/ (410 t/h boiler C code)
+   → plant_simulation/Modelica/MyDrumBoiler.mo (high-fidelity)
+
+📍 LOOKING FOR EXPERIMENTAL SCRIPTS?
+   → experiments/llm_comparison_experiment.py (test LLMs)
+   → experiments/prompt_optimization_experiment.py (test prompts)
+   → experiments/run_experiments.py (main framework)
+
+📍 LOOKING FOR LOGS?
+   → logs/ (10 LLM interaction log files)
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 FOR TODAY'S MEETING - PRINT THESE 4:
+
+1. docs/meeting_materials/QUICK_REFERENCE_CARD.txt
+2. docs/meeting_materials/THREE_CRITICAL_QUESTIONS.md
+3. docs/Weekly_Summary_One_Page.md
+4. docs/CREDIBILITY_CONCERNS_ONE_PAGE.md
+
+═══════════════════════════════════════════════════════════════════════
+
+📁 MAIN FOLDERS:
+
+Root (8 files)              → Essential project files only
+controllers/ (9 files)      → All controller implementations
+experiments/ (9 files)      → Experimental scripts
+docs/ (14 files)            → Main documentation
+docs/meeting_materials/     → All meeting docs (16 files)
+results_archive/            → All experimental data
+plant_simulation/           → All plant models
+logs/                       → LLM interaction logs
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ EVERYTHING ORGANIZED AND READY! 🚀
+
+═══════════════════════════════════════════════════════════════════════
+
+
